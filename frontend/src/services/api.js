@@ -1,4 +1,4 @@
-const API_BASE_URL = 'http://localhost:5000/api';
+const API_BASE_URL = 'https://cosmo-travel.onrender.com/api';
 
 /**
  * Fetch all hotels with optional destination query
